@@ -29,12 +29,12 @@ L=4, half-filling), enabling direct comparison.
 | MPS-TDVP | TeNPy | bond dimension χ |
 | Pauli path | from scratch | truncation threshold ε |
 
-## Key Results
 
-- Trotter at δt=0.1 (2nd order) is essentially exact at U/t=2 for L=4: Néel error ≤ 3.4×10⁻³ for t ≤ 6
-- TDVP matches the exact result (to within ~10⁻⁵ at t=4) only at χ=16, the full bond dimension for L=4; below that the error falls slowly (0.67 → 0.10 from χ=1 to 8)
-- Pauli path converges systematically for ε ≤ 10⁻²: the error at t=3 falls from 0.36 to ~4×10⁻⁴ (ε=10⁻² → 10⁻⁵). In its Trotter circuit, both hopping half-steps use the same gate order, so it is first-order accurate in the state
-- Only the Trotter error was swept over U/t (see [fermi-hubbard-quantum-sim](https://github.com/Addreta/fermi-hubbard-quantum-sim)). The first-order error grows with U/t overall, though not monotonically, while the commutator norm ‖[H_hop, H_int]‖ grows linearly with U; TDVP and Pauli path were run at U/t=2 only
+  ## Key Results
+L=4, U/t=2, δt=0.1:
+- 2nd-order Trotter stays within 3.4×10⁻³ of the exact Néel value for t ≤ 6.
+- MPS-TDVP reaches about 10⁻⁵ error at t=4 with χ=16, the full bond dimension for L=4.
+- Pauli path (ε=10⁻⁵) is within 10⁻³ of the exact value at t=3. Its circuit is not a true 2nd-order Trotter, since both hopping half-steps use the same gate order.
 
 ## Notebooks
 
