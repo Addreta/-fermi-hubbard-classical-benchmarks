@@ -35,7 +35,11 @@ L=4, U/t=2, δt=0.1:
 - 2nd-order Trotter stays within 3.4×10⁻³ of the exact Néel value for t ≤ 6.
 - MPS-TDVP reaches about 10⁻⁵ error at t=4 with χ=16, the full bond dimension for L=4.
 - Pauli path (ε=10⁻⁵) is within 10⁻³ of the exact value at t=3. Its circuit is not a true 2nd-order Trotter, since both hopping half-steps use the same gate order.
-
+## Key Results
+L=4, U/t=2:
+- 2nd-order Trotter (δt=0.1) stays within 3.4×10⁻³ of the exact Néel value for t ≤ 6.
+- MPS-TDVP (δt=0.05) reaches about 10⁻⁵ error at t=4 with χ=16, the full bond dimension for L=4.
+- Pauli path (δt=0.1, ε=10⁻⁵) is within 10⁻³ of the exact value at t=3. Its circuit is not a true 2nd-order Trotter, since both hopping half-steps use the same gate order.
 ## Notebooks
 
 - `mps_tdvp.ipynb` — Trotter vs TDVP vs exact
